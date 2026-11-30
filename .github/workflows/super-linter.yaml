@@ -1,6 +1,6 @@
-# Managed by ghwm (super-linter@2.0.6)
+# Managed by ghwm (super-linter@2.0.7)
 # Source: @ghwfxlab/super-linter:super-linter.yaml
-# Hash: sha256:0a969b7108a49dfa2967a55412e5e69fd5d4b7f2419eabfa34941b4c70558615
+# Hash: sha256:60791358412c2bf8364b0a30925c50e8c39ae6beb27b580699dec5b165025a34
 # Re-run `ghwm install` to refresh this file.
 
 # ---
@@ -192,7 +192,7 @@ jobs:
         if: >
           env.SUPER_LINTER_CUSTOM_IMAGE != '' && env.RUN_SUPER_LINTER_CUSTOM_DRIFT_CHECK == 'true' &&
           github.event_name == 'pull_request'
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
 
       - name: Check the changed files against the lean image
         if: >
